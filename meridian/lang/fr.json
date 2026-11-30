@@ -1,0 +1,18 @@
+{
+    "_meta": {
+        "language": "Français"
+    },
+    "mr_skip": "Aller au contenu",
+    "mr_menu": "Menu",
+    "mr_nav": "Navigation principale",
+    "mr_footer_nav": "Navigation du pied de page",
+    "mr_explore": "Explorer",
+    "mr_home": "Accueil",
+    "mr_breadcrumb": "Fil d'Ariane",
+    "mr_read_time": "%d min de lecture",
+    "mr_details": "Détails",
+    "mr_category": "Catégorie",
+    "mr_tag": "Étiquette",
+    "mr_recent": "Articles récents",
+    "mr_learn_more": "En savoir plus"
+}

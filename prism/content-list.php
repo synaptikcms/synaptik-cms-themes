@@ -15,7 +15,7 @@
 
 <section class="prism-list-section">
   <div class="content-container">
-    <?php if (empty($articles) && empty($projects)): ?>
+    <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
     <p><?php echo ($list_type === 'category') ? __t('no_content_in_category') : __t('no_content_with_tag'); ?></p>
     <?php else: ?>
       <?php if (!empty($articles)): ?>
@@ -34,6 +34,15 @@
         <?php foreach ($projects as $project): echo render_project_card($project); endforeach; ?>
       </div>
       <?php endif; ?>
+      <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+        <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+      <div class="prism-section-header prism-section-header--spaced">
+        <span class="prism-section-label"><?php echo hsc(sl_type_label($typeSlug, true)); ?></span>
+      </div>
+      <div class="articles-grid">
+        <?php foreach ($typeItems as $typeItem): echo render_article_card($typeItem); endforeach; ?>
+      </div>
+      <?php endforeach; ?>
     <?php endif; ?>
   </div>
 </section>

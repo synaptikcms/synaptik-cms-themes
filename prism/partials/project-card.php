@@ -12,7 +12,7 @@ $card_class   = $card_class ?? 'project-card';
      aria-label="<?php echo htmlspecialchars($project['title']); ?>">
     <?php if (!empty($project['image'])): ?>
     <div class="project-thumbnail">
-      <img src="<?php echo getBaseUrl() . htmlspecialchars($project['image']); ?>"
+      <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($project['image']) : $project['image']); ?>"
            alt="<?php echo htmlspecialchars($project['title']); ?>"
            loading="lazy">
     </div>

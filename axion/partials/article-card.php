@@ -9,7 +9,7 @@
 <article class="article-card ax-card">
   <?php if (!empty($article['image'])): ?>
   <a href="<?php echo $article_link; ?>" class="ax-card-media">
-    <img src="<?php echo getBaseUrl() . htmlspecialchars($article['image']); ?>" alt="<?php echo htmlspecialchars($article['title']); ?>" loading="lazy" decoding="async">
+    <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($article['image']) : $article['image']); ?>" alt="<?php echo htmlspecialchars($article['title']); ?>" loading="lazy" decoding="async">
   </a>
   <?php endif; ?>
   <div class="ax-card-body">

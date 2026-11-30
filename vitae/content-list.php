@@ -30,7 +30,7 @@ switch ($list_type) {
         <?php if (!empty($eyebrow)): ?><p class="vt-list-eyebrow"><?php echo $eyebrow; ?></p><?php endif; ?>
         <h1 class="vt-list-heading"><?php echo $heading; ?></h1>
     </header>
-    <?php if (empty($articles) && empty($projects)): ?>
+    <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
     <p class="vt-empty"><?php echo __t('vitae_nothing'); ?></p>
     <?php endif; ?>
     <?php if (!empty($projects)): ?>
@@ -43,4 +43,11 @@ switch ($list_type) {
         <?php foreach ($articles as $article): echo render_article_card($article); endforeach; ?>
     </ul>
     <?php endif; ?>
+    <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+        <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+    <p class="vt-list-eyebrow"><?php echo hsc(sl_type_label($typeSlug, true)); ?></p>
+    <ul class="vt-articles-list" role="list">
+        <?php foreach ($typeItems as $typeItem): echo render_article_card($typeItem); endforeach; ?>
+    </ul>
+    <?php endforeach; ?>
 </div>

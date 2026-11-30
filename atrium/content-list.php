@@ -29,7 +29,7 @@ elseif ($list_type === 'tag')        { $df_kicker = __t('breadcrumb_tag');      
   </header>
 
   <?php if ($list_type === 'category' || $list_type === 'tag'): ?>
-    <?php if (empty($articles) && empty($projects)): ?>
+    <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
     <p class="atrium-empty"><?php echo ($list_type === 'category') ? __t('no_content_in_category') : __t('no_content_with_tag'); ?></p>
     <?php else: ?>
       <?php if (!empty($articles)): ?>
@@ -44,6 +44,13 @@ elseif ($list_type === 'tag')        { $df_kicker = __t('breadcrumb_tag');      
         <?php foreach ($projects as $df_p): echo render_project_card($df_p); endforeach; ?>
       </div>
       <?php endif; ?>
+      <?php foreach (($by_type ?? []) as $df_slug => $df_items): ?>
+        <?php if ($df_slug === 'article' || $df_slug === 'project') continue; ?>
+      <h2 class="atrium-list-sub atrium-list-sub--spaced"><?php echo hsc(sl_type_label($df_slug, true)); ?></h2>
+      <div class="atrium-cards atrium-stagger">
+        <?php foreach ($df_items as $df_i): echo render_article_card($df_i); endforeach; ?>
+      </div>
+      <?php endforeach; ?>
     <?php endif; ?>
 
   <?php elseif ($list_type === 'project'): ?>

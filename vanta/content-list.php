@@ -44,7 +44,7 @@ switch ($list_type) {
         <h1 class="list-page-heading"><?php echo $heading; ?></h1>
     </header>
 
-    <?php if (empty($articles) && empty($projects)): ?>
+    <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
         <p class="empty-state"><?php echo __t('no_type_found') ?: 'Nothing here yet.'; ?></p>
     <?php endif; ?>
 
@@ -81,5 +81,17 @@ switch ($list_type) {
         </div>
         <?php endif; ?>
     <?php endif; ?>
+
+    <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+        <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+        <div class="list-category-group" style="margin-top:3rem;">
+            <p class="list-category-label"><?php echo hsc(sl_type_label($typeSlug, true)); ?></p>
+        <div class="articles-grid">
+            <?php foreach ($typeItems as $typeItem): ?>
+                <?php echo render_article_card($typeItem); ?>
+            <?php endforeach; ?>
+        </div>
+        </div>
+    <?php endforeach; ?>
 
 </div>

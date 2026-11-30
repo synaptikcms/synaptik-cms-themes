@@ -20,7 +20,7 @@
 
     <section class="category-content">
       <div class="content-container">
-        <?php if (empty($articles) && empty($projects)): ?>
+        <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
             <p><?php echo __t('no_content_in_category'); ?></p>
         <?php else: ?>
             <?php if (!empty($articles)): ?>
@@ -39,6 +39,15 @@
                     <?php endforeach; ?>
                 </div>
             <?php endif; ?>
+            <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+                <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+                <h2><?php echo hsc(sl_type_label($typeSlug, true)); ?></h2>
+                <div class="articles-grid">
+                    <?php foreach ($typeItems as $typeItem): ?>
+                        <?php echo render_article_card($typeItem); ?>
+                    <?php endforeach; ?>
+                </div>
+            <?php endforeach; ?>
         <?php endif; ?>
       </div>
     </section>
@@ -47,7 +56,7 @@
 
     <section class="tag-content">
       <div class="content-container">
-        <?php if (empty($articles) && empty($projects)): ?>
+        <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
             <p><?php echo __t('no_content_with_tag'); ?></p>
         <?php else: ?>
             <?php if (!empty($articles)): ?>
@@ -66,6 +75,15 @@
                     <?php endforeach; ?>
                 </div>
             <?php endif; ?>
+            <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+                <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+                <h2><?php echo hsc(sl_type_label($typeSlug, true)); ?></h2>
+                <div class="articles-grid">
+                    <?php foreach ($typeItems as $typeItem): ?>
+                        <?php echo render_article_card($typeItem); ?>
+                    <?php endforeach; ?>
+                </div>
+            <?php endforeach; ?>
         <?php endif; ?>
       </div>
     </section>

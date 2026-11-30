@@ -1,0 +1,79 @@
+{
+  "name": "Meridian demo",
+  "settings": {
+    "articles_per_page": 6,
+    "projects_per_page": 3,
+    "show_articles_on_homepage": true,
+    "show_projects_on_homepage": true,
+    "show_breadcrumbs": false,
+    "show_search_icon": true
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "url": ""
+    },
+    {
+      "label": "About",
+      "url": "about/"
+    },
+    {
+      "label": "Services",
+      "url": "services/"
+    },
+    {
+      "label": "Pricing",
+      "url": "pricing/"
+    },
+    {
+      "label": "Insights",
+      "url": "insights/"
+    },
+    {
+      "label": "Work",
+      "url": "work/"
+    },
+    {
+      "label": "Contact",
+      "url": "contact/"
+    }
+  ],
+  "identity": {
+    "site_title": "Harbourline Advisory",
+    "site_description": "Clear thinking for organisations in motion.",
+    "footer_text": "&copy; {year} Harbourline Advisory. All rights reserved.",
+    "footer_social_links": [
+      {
+        "platform": "linkedin",
+        "url": "https://example.com/linkedin"
+      }
+    ],
+    "contact_email": "contact@example.com"
+  },
+  "custom_fields": {},
+  "categories": {
+    "strategy": {
+      "name": "Strategy"
+    },
+    "risk": {
+      "name": "Risk"
+    },
+    "operations": {
+      "name": "Operations"
+    },
+    "engagements": {
+      "name": "Engagements"
+    }
+  },
+  "tags": {
+    "planning": {
+      "name": "Planning"
+    },
+    "compliance": {
+      "name": "Compliance"
+    },
+    "operations": {
+      "name": "Operations"
+    }
+  }
+}

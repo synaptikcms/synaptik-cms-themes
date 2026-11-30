@@ -1,0 +1,95 @@
+{
+  "blocks": [
+    {
+      "type": "page_banner",
+      "v": {
+        "eyebrow": "About us",
+        "title": "A small firm with a long memory",
+        "lead": "We have advised leadership teams for over twenty years, and we still prefer small teams and direct conversations."
+      }
+    },
+    {
+      "type": "media_split",
+      "v": {
+        "anchor": "",
+        "eyebrow": "Our story",
+        "title": "Founded on a simple idea",
+        "lead": "",
+        "text": "Harbourline was founded by advisers who wanted to work differently: fewer slides, more time with the people doing the work, and fees that reflect the value delivered.",
+        "bullets": [
+          "Founded by practitioners",
+          "Independent and owner-managed",
+          "Clients across fourteen industries"
+        ],
+        "link_label": "",
+        "link_url": "",
+        "src": "files/starter-meridian/split.webp",
+        "alt": "Abstract blue and brass shapes",
+        "reverse": ""
+      }
+    },
+    {
+      "type": "kpis",
+      "bg": "navy",
+      "v": {
+        "title": "",
+        "items": [
+          {
+            "value": "20+",
+            "label": "Years in practice"
+          },
+          {
+            "value": "350",
+            "label": "Engagements"
+          },
+          {
+            "value": "14",
+            "label": "Industries"
+          },
+          {
+            "value": "96%",
+            "label": "Client retention"
+          }
+        ]
+      }
+    },
+    {
+      "type": "team_cards",
+      "v": {
+        "anchor": "",
+        "eyebrow": "The team",
+        "title": "People you will actually work with",
+        "lead": "",
+        "items": [
+          {
+            "src": "",
+            "name": "Alex Morgan",
+            "role": "Managing Partner",
+            "text": "Leads strategy engagements and the firm."
+          },
+          {
+            "src": "",
+            "name": "Sam Rivera",
+            "role": "Partner, Operations",
+            "text": "Turns plans into everyday practice."
+          },
+          {
+            "src": "",
+            "name": "Taylor Brooks",
+            "role": "Partner, Risk",
+            "text": "Builds controls that people follow."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta_band",
+      "v": {
+        "title": "Let us talk about your next step",
+        "text": "We reply within one business day.",
+        "link_label": "Contact us",
+        "link_url": "@page:contact"
+      }
+    }
+  ]
+}

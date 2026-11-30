@@ -1,0 +1,191 @@
+{
+  "blocks": [
+    {
+      "type": "masthead",
+      "v": {
+        "eyebrow": "Advisory & delivery",
+        "title": "Clear thinking for organisations in motion",
+        "lead": "Harbourline helps leadership teams make confident decisions and turn them into results, from strategy to the first quarter of delivery.",
+        "cta1_label": "Our services",
+        "cta1_url": "@page:services",
+        "cta2_label": "Contact us",
+        "cta2_url": "@page:contact",
+        "layout": "split",
+        "src": "files/starter-meridian/hero.webp",
+        "alt": "Abstract navy and brass shapes"
+      }
+    },
+    {
+      "type": "kpis",
+      "bg": "navy",
+      "v": {
+        "title": "",
+        "items": [
+          {
+            "value": "20+",
+            "label": "Years of experience"
+          },
+          {
+            "value": "350",
+            "label": "Engagements delivered"
+          },
+          {
+            "value": "14",
+            "label": "Industries"
+          },
+          {
+            "value": "96%",
+            "label": "Client retention"
+          }
+        ]
+      }
+    },
+    {
+      "type": "services",
+      "v": {
+        "anchor": "services",
+        "eyebrow": "What we do",
+        "title": "Services built around your goals",
+        "lead": "Three practices, one team, a single point of contact.",
+        "columns": "3",
+        "items": [
+          {
+            "icon": "chart",
+            "title": "Strategy",
+            "text": "Market analysis, positioning and a roadmap your teams can actually follow."
+          },
+          {
+            "icon": "shield",
+            "title": "Risk and compliance",
+            "text": "Frameworks, controls and reporting that satisfy regulators without slowing the business."
+          },
+          {
+            "icon": "layers",
+            "title": "Operations",
+            "text": "Process design and delivery support to turn the plan into everyday practice."
+          }
+        ]
+      }
+    },
+    {
+      "type": "media_split",
+      "bg": "tint",
+      "v": {
+        "anchor": "",
+        "eyebrow": "Our approach",
+        "title": "Independent, transparent, long-term",
+        "lead": "",
+        "text": "We are not tied to any product or vendor. Our recommendations follow your interests, and our fees are agreed before we start.",
+        "bullets": [
+          "Senior people on every engagement",
+          "Fixed fees, no surprises",
+          "Knowledge transferred to your team"
+        ],
+        "link_label": "About us",
+        "link_url": "@page:about",
+        "src": "files/starter-meridian/split.webp",
+        "alt": "Abstract blue and brass shapes",
+        "reverse": ""
+      }
+    },
+    {
+      "type": "steps",
+      "v": {
+        "anchor": "",
+        "eyebrow": "How we work",
+        "title": "From first call to lasting results",
+        "lead": "",
+        "items": [
+          {
+            "title": "Listen",
+            "text": "We start with your questions, not our methods."
+          },
+          {
+            "title": "Diagnose",
+            "text": "A short, evidence-based assessment of where you stand."
+          },
+          {
+            "title": "Plan",
+            "text": "A prioritised roadmap with owners, dates and measures."
+          },
+          {
+            "title": "Deliver",
+            "text": "We stay close to the work until the results show."
+          }
+        ]
+      }
+    },
+    {
+      "type": "voices",
+      "bg": "tint",
+      "v": {
+        "anchor": "",
+        "eyebrow": "Testimonials",
+        "title": "What clients say",
+        "lead": "",
+        "items": [
+          {
+            "text": "They asked better questions than anyone else we had worked with, and the plan they delivered was one we could execute.",
+            "author": "Jordan Ellis",
+            "role": "Chief Operating Officer, Example Industries"
+          },
+          {
+            "text": "Clear, direct and genuinely independent. We would hire them again tomorrow.",
+            "author": "Priya Nair",
+            "role": "Managing Director, Sample Holdings"
+          },
+          {
+            "text": "The team left us with tools and habits, not just a report.",
+            "author": "Marcus Webb",
+            "role": "Head of Strategy, Demo Group"
+          }
+        ]
+      }
+    },
+    {
+      "type": "latest_posts",
+      "v": {
+        "eyebrow": "Insights",
+        "title": "Latest thinking",
+        "kind": "article",
+        "count": "3",
+        "link_label": "All articles"
+      }
+    },
+    {
+      "type": "faq_list",
+      "bg": "tint",
+      "v": {
+        "eyebrow": "FAQ",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "q": "How do we get started?",
+            "a": "Book a free introductory call. We listen first, then propose a scope and a fixed fee."
+          },
+          {
+            "q": "What size of company do you work with?",
+            "a": "Mostly organisations between 50 and 2,000 people, although we advise smaller ones on specific questions."
+          },
+          {
+            "q": "How long does an engagement last?",
+            "a": "From a few weeks for a diagnostic to a year or more for a transformation programme."
+          },
+          {
+            "q": "Do you work remotely?",
+            "a": "Yes. We combine on-site workshops with remote follow-up, depending on what suits the team."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta_band",
+      "v": {
+        "title": "Let us talk about your next step",
+        "text": "We reply within one business day.",
+        "link_label": "Contact us",
+        "link_url": "@page:contact"
+      }
+    }
+  ]
+}

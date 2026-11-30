@@ -17,6 +17,33 @@
     onScroll();
   }
 
+  var root = document.documentElement;
+  var themeToggle = document.getElementById('ax-theme-toggle');
+  var syncTheme = function () {
+    if (themeToggle) themeToggle.setAttribute('aria-pressed', root.getAttribute('data-theme') === 'dark' ? 'true' : 'false');
+  };
+  var storedTheme = function () {
+    try { var v = localStorage.getItem('axion_theme'); return v === 'dark' || v === 'light' ? v : null; } catch (e) { return null; }
+  };
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('axion_theme', next); } catch (e) {}
+      syncTheme();
+    });
+    syncTheme();
+  }
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    var onSystemChange = function (e) {
+      if (storedTheme()) return;
+      root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+      syncTheme();
+    };
+    if (mq.addEventListener) mq.addEventListener('change', onSystemChange);
+  }
+
   // Mobile burger toggle.
   var burger = document.getElementById('ax-burger');
   var nav = document.getElementById('ax-nav');

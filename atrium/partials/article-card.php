@@ -11,7 +11,7 @@ $article_link = $article_link ?? '#';
   <a href="<?php echo $article_link; ?>" class="atrium-card-link" data-atrium-link>
     <div class="atrium-card-media">
       <?php if (!empty($article['image'])): ?>
-      <img src="<?php echo getBaseUrl() . htmlspecialchars($article['image']); ?>"
+      <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($article['image']) : $article['image']); ?>"
            alt="<?php echo htmlspecialchars($article['title']); ?>"
            loading="lazy" decoding="async">
       <?php else: ?>

@@ -33,7 +33,7 @@ switch ($list_type) {
         <h1 class="ink-list-heading"><?php echo $heading; ?></h1>
     </header>
 
-    <?php if (empty($articles) && empty($projects)): ?>
+    <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
         <p class="ink-empty"><?php echo __t('page_not_found_desc') ?: 'Nothing here yet.'; ?></p>
     <?php endif; ?>
 
@@ -53,4 +53,14 @@ switch ($list_type) {
         <?php endforeach; ?>
     </div>
     <?php endif; ?>
+
+    <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+        <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+    <div class="ink-list-group-label"><?php echo hsc(sl_type_label($typeSlug, true)); ?></div>
+    <div class="ink-masonry">
+        <?php foreach ($typeItems as $typeItem): ?>
+            <?php echo render_article_card($typeItem); ?>
+        <?php endforeach; ?>
+    </div>
+    <?php endforeach; ?>
 </div>

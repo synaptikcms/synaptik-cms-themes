@@ -14,7 +14,7 @@ $desc = $project['description'] ?? '';
 <article class="ink-card ink-project-card">
     <?php if (!empty($project['image'])): ?>
     <div class="ink-project-card-image">
-        <img src="<?php echo getBaseUrl() . htmlspecialchars($project['image']); ?>"
+        <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($project['image']) : $project['image']); ?>"
              alt="<?php echo htmlspecialchars($project['title']); ?>">
     </div>
     <?php endif; ?>

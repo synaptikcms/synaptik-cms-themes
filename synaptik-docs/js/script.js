@@ -101,9 +101,10 @@
         var tocTick = false;
         function updateToc() {
             var current = null;
+            var offset = (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 100) + 8;
             for (var i = headings.length - 1; i >= 0; i--) {
                 var top = headings[i].el.getBoundingClientRect().top;
-                if (top <= 100) { current = headings[i]; break; }
+                if (top <= offset) { current = headings[i]; break; }
             }
             tocLinks.forEach(function (l) { l.classList.remove('toc-active'); });
             if (current) current.link.classList.add('toc-active');

@@ -6,7 +6,7 @@
 <article class="<?php echo hsc($card_class); ?>">
     <?php if (!empty($project['image'])): ?>
     <a href="<?php echo $project_link; ?>" class="project-thumbnail">
-        <img src="<?php echo getBaseUrl() . hsc($project['image']); ?>" alt="<?php echo hsc(!empty($project['image_alt']) ? $project['image_alt'] : $project['title']); ?>" loading="lazy">
+        <img src="<?php echo getBaseUrl() . hsc(function_exists('get_thumb_src') ? get_thumb_src($project['image']) : $project['image']); ?>" alt="<?php echo hsc(!empty($project['image_alt']) ? $project['image_alt'] : $project['title']); ?>" loading="lazy">
     </a>
     <?php endif; ?>
     <div class="project-overlay">

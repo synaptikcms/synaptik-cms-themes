@@ -1,0 +1,85 @@
+{
+  "blocks": [
+    {
+      "type": "page_banner",
+      "v": {
+        "eyebrow": "Pricing",
+        "title": "Simple, transparent plans",
+        "lead": "Choose the level of support that fits, and change it as your needs evolve."
+      }
+    },
+    {
+      "type": "plans",
+      "v": {
+        "anchor": "",
+        "eyebrow": "Plans",
+        "title": "Three ways to work together",
+        "lead": "",
+        "items": [
+          {
+            "name": "Essential",
+            "price": "$290",
+            "period": "/ month",
+            "features": "Monthly advisory call\nQuarterly review\nEmail support",
+            "highlight": "",
+            "link_label": "Get started",
+            "url": "@page:contact"
+          },
+          {
+            "name": "Business",
+            "price": "$690",
+            "period": "/ month",
+            "features": "Everything in Essential\nTwo workshops a quarter\nDedicated adviser\nPriority support",
+            "highlight": "1",
+            "link_label": "Get started",
+            "url": "@page:contact"
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "period": "",
+            "features": "Everything in Business\nOn-site team\nService agreement\nExecutive reporting",
+            "highlight": "",
+            "link_label": "Talk to us",
+            "url": "@page:contact"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq_list",
+      "bg": "tint",
+      "v": {
+        "eyebrow": "FAQ",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "q": "How do we get started?",
+            "a": "Book a free introductory call. We listen first, then propose a scope and a fixed fee."
+          },
+          {
+            "q": "What size of company do you work with?",
+            "a": "Mostly organisations between 50 and 2,000 people, although we advise smaller ones on specific questions."
+          },
+          {
+            "q": "How long does an engagement last?",
+            "a": "From a few weeks for a diagnostic to a year or more for a transformation programme."
+          },
+          {
+            "q": "Do you work remotely?",
+            "a": "Yes. We combine on-site workshops with remote follow-up, depending on what suits the team."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta_band",
+      "v": {
+        "title": "Let us talk about your next step",
+        "text": "We reply within one business day.",
+        "link_label": "Contact us",
+        "link_url": "@page:contact"
+      }
+    }
+  ]
+}

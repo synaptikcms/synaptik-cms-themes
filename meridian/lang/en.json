@@ -1,0 +1,18 @@
+{
+    "_meta": {
+        "language": "English"
+    },
+    "mr_skip": "Skip to content",
+    "mr_menu": "Menu",
+    "mr_nav": "Main navigation",
+    "mr_footer_nav": "Footer navigation",
+    "mr_explore": "Explore",
+    "mr_home": "Home",
+    "mr_breadcrumb": "Breadcrumb",
+    "mr_read_time": "%d min read",
+    "mr_details": "Details",
+    "mr_category": "Category",
+    "mr_tag": "Tag",
+    "mr_recent": "Recent articles",
+    "mr_learn_more": "Learn more"
+}

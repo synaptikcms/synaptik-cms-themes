@@ -6,7 +6,7 @@ $heading = in_array($list_type, ['article', 'page', 'project'], true)
 <div class="content-list">
     <p class="prompt-line"><span class="prompt-sign">$</span> ls <?php echo hsc($heading); ?>/</p>
 
-    <?php if (empty($articles) && empty($projects)): ?>
+    <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
     <p class="empty-state"><?php echo hsc(__t('no_content_yet') ?: 'Nothing here yet.'); ?></p>
     <?php endif; ?>
 
@@ -25,4 +25,13 @@ $heading = in_array($list_type, ['article', 'page', 'project'], true)
         <?php endforeach; ?>
     </div>
     <?php endif; ?>
+
+    <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+        <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+    <div class="file-list">
+        <?php foreach ($typeItems as $typeItem): ?>
+            <?php echo render_article_card($typeItem); ?>
+        <?php endforeach; ?>
+    </div>
+    <?php endforeach; ?>
 </div>

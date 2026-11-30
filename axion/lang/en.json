@@ -3,6 +3,7 @@
     "theme": "Axion",
     "locale": "en"
   },
+  "toggle_theme": "Toggle light/dark mode",
   "get_in_touch": "Get in touch",
   "hero_lede_default": "Built on a flat-file foundation, designed for clarity, shipped without a database. Every page, every article, every project — written once, served fast, owned entirely.",
   "hero_badge": "Open Source · MIT",

@@ -12,7 +12,7 @@ $hasImage = !empty($project['image']);
 <article class="vt-project-card vt-reveal" style="--vt-card-i:<?php echo (int)($i ?? 0); ?>">
     <?php if ($hasImage): ?>
     <a href="<?php echo $project_link; ?>" class="vt-card-img-wrap" tabindex="-1" aria-hidden="true">
-        <img src="<?php echo getBaseUrl() . htmlspecialchars($project['image']); ?>"
+        <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($project['image']) : $project['image']); ?>"
              alt="<?php echo htmlspecialchars($project['title']); ?>" loading="lazy" class="vt-card-img">
         <div class="vt-card-overlay" aria-hidden="true"></div>
     </a>

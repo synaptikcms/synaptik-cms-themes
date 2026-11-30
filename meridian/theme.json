@@ -1,0 +1,10 @@
+{
+    "synaptik_theme": true,
+    "name": "Meridian",
+    "folder": "meridian",
+    "version": "1.0.0",
+    "author": "Synaptik",
+    "author_url": "https://synaptikcms.com",
+    "description": "A serious corporate theme with 18 ready-made sections for the Visual Page Builder, page templates, partials and full styling of every CMS feature: shortcodes, columns, tabs, related items, galleries and search. EN, FR, ES.",
+    "demo_url": "theme-info/meridian-theme/"
+}

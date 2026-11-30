@@ -1,0 +1,110 @@
+{
+  "blocks": [
+    {
+      "type": "page_banner",
+      "v": {
+        "eyebrow": "Services",
+        "title": "Practical help, from plan to delivery",
+        "lead": "Three practices that work together or on their own."
+      }
+    },
+    {
+      "type": "services",
+      "v": {
+        "anchor": "",
+        "eyebrow": "What we do",
+        "title": "Our practices",
+        "lead": "",
+        "columns": "3",
+        "items": [
+          {
+            "icon": "chart",
+            "title": "Strategy",
+            "text": "Market analysis, positioning, portfolio choices and a roadmap with clear priorities."
+          },
+          {
+            "icon": "shield",
+            "title": "Risk and compliance",
+            "text": "Governance, controls and reporting designed for your regulators and your teams."
+          },
+          {
+            "icon": "layers",
+            "title": "Operations",
+            "text": "Process design, programme management and delivery support."
+          },
+          {
+            "icon": "users",
+            "title": "Organisation",
+            "text": "Structures, roles and ways of working that fit the strategy."
+          },
+          {
+            "icon": "target",
+            "title": "Performance",
+            "text": "Measures that matter and the routines to review them."
+          },
+          {
+            "icon": "globe",
+            "title": "Expansion",
+            "text": "Entering new markets with a realistic plan and local partners."
+          }
+        ]
+      }
+    },
+    {
+      "type": "media_split",
+      "bg": "tint",
+      "v": {
+        "anchor": "",
+        "eyebrow": "Working with us",
+        "title": "A fixed scope and a fixed fee",
+        "lead": "",
+        "text": "Every engagement starts with a written scope, a named team and a price. If the scope changes, we agree it with you first.",
+        "bullets": [
+          "Written scope before we start",
+          "Named senior team",
+          "Regular, short progress reviews"
+        ],
+        "link_label": "See our plans",
+        "link_url": "@page:pricing",
+        "src": "files/starter-meridian/split.webp",
+        "alt": "Abstract blue and brass shapes",
+        "reverse": "1"
+      }
+    },
+    {
+      "type": "faq_list",
+      "bg": "tint",
+      "v": {
+        "eyebrow": "FAQ",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "q": "How do we get started?",
+            "a": "Book a free introductory call. We listen first, then propose a scope and a fixed fee."
+          },
+          {
+            "q": "What size of company do you work with?",
+            "a": "Mostly organisations between 50 and 2,000 people, although we advise smaller ones on specific questions."
+          },
+          {
+            "q": "How long does an engagement last?",
+            "a": "From a few weeks for a diagnostic to a year or more for a transformation programme."
+          },
+          {
+            "q": "Do you work remotely?",
+            "a": "Yes. We combine on-site workshops with remote follow-up, depending on what suits the team."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta_band",
+      "v": {
+        "title": "Let us talk about your next step",
+        "text": "We reply within one business day.",
+        "link_label": "Contact us",
+        "link_url": "@page:contact"
+      }
+    }
+  ]
+}

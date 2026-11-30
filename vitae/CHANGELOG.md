@@ -1,5 +1,20 @@
 # Vitae Theme — Changelog
 
+## [1.0.4] — 2026-11-30
+
+### Added
+
+- **Custom content types on category and tag pages** — items of custom content types now show on category and tag pages, grouped by type, on CMS 1.4.9 and later.
+- **Demo content** — install a ready-made CV, skills, timeline, projects, articles and menu in one click from Appearance → Themes, on CMS 1.4.9 and later.
+
+### Changed
+
+- **Smaller card images** — cards now load the thumbnail generated at upload instead of the full-size image on CMS 1.4.9 and later, so list pages load faster. Older versions keep the full-size image.
+
+### Fixed
+
+- **Wrong CV data page** — the home page now prefers the `home-data` page over an `about` page that comes first alphabetically.
+
 ## [1.0.2] — 2026-08-26
 
 ### Fixed

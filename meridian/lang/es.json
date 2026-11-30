@@ -1,0 +1,18 @@
+{
+    "_meta": {
+        "language": "Español"
+    },
+    "mr_skip": "Saltar al contenido",
+    "mr_menu": "Menú",
+    "mr_nav": "Navegación principal",
+    "mr_footer_nav": "Navegación del pie de página",
+    "mr_explore": "Explorar",
+    "mr_home": "Inicio",
+    "mr_breadcrumb": "Ruta de navegación",
+    "mr_read_time": "%d min de lectura",
+    "mr_details": "Detalles",
+    "mr_category": "Categoría",
+    "mr_tag": "Etiqueta",
+    "mr_recent": "Artículos recientes",
+    "mr_learn_more": "Saber más"
+}

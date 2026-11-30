@@ -33,7 +33,7 @@
     </header>
 
     <?php if ($list_type === 'category' || $list_type === 'tag'): ?>
-      <?php if (empty($articles) && empty($projects)): ?>
+      <?php if (empty($articles) && empty($projects) && empty($by_type)): ?>
         <p class="my-list-empty">
           <?php echo $list_type === 'category' ? __t('no_content_in_category') : __t('no_content_with_tag'); ?>
         </p>
@@ -50,6 +50,13 @@
             <?php foreach ($projects as $project): echo render_project_card($project); endforeach; ?>
           </div>
         <?php endif; ?>
+        <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+          <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+          <h2 class="my-list-subhead"><?php echo hsc(sl_type_label($typeSlug, true)); ?></h2>
+          <div class="articles-grid" data-reveal>
+            <?php foreach ($typeItems as $typeItem): echo render_article_card($typeItem); endforeach; ?>
+          </div>
+        <?php endforeach; ?>
       <?php endif; ?>
 
     <?php elseif ($list_type === 'project'): ?>

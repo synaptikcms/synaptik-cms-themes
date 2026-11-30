@@ -123,4 +123,18 @@ switch ($list_type) {
     <p class="list-empty"><?php echo sprintf(__t('no_type_found'), sl_type_label('article', true)); ?></p>
     <?php endif; ?>
 
+    <?php if ($list_type === 'category' || $list_type === 'tag'): ?>
+    <?php foreach (($by_type ?? []) as $typeSlug => $typeItems): ?>
+        <?php if ($typeSlug === 'article' || $typeSlug === 'project') continue; ?>
+    <section class="list-section">
+        <h2 class="list-section-title"><?php echo hsc(sl_type_label($typeSlug, true)); ?></h2>
+        <div class="articles-grid">
+            <?php foreach ($typeItems as $typeItem): ?>
+                <?php echo render_article_card($typeItem); ?>
+            <?php endforeach; ?>
+        </div>
+    </section>
+    <?php endforeach; ?>
+    <?php endif; ?>
+
 </div>

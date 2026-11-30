@@ -52,9 +52,9 @@ foreach (sl_load_index('page') as $p) {
 $cvDataSlugs = vitae_option('cv_page_slugs', ['home-data', 'homedata', 'about', 'a-propos', 'apropos']);
 $cvPage      = null;
 $allPages    = sl_load_index('page');
-foreach ($allPages as $p) {
-    $slug = strtolower($p['slug'] ?? '');
-    foreach ($cvDataSlugs as $candidate) {
+foreach ($cvDataSlugs as $candidate) {
+    foreach ($allPages as $p) {
+        $slug = strtolower($p['slug'] ?? '');
         if (strpos($slug, $candidate) !== false) {
             $cvPage = sl_load_item('page', $p['_file'] ?? $slug);
             break 2;

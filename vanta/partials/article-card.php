@@ -13,7 +13,7 @@
 
     <?php if (!empty($article['image'])): ?>
     <div class="card-image">
-        <img src="<?php echo getBaseUrl() . htmlspecialchars($article['image']); ?>"
+        <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($article['image']) : $article['image']); ?>"
              alt="<?php echo htmlspecialchars($article['title']); ?>"
              loading="lazy">
     </div>

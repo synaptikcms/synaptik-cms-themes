@@ -10,7 +10,7 @@
 <article class="project-card my-card my-card--project <?php echo htmlspecialchars($card_class ?? ''); ?>">
   <?php if (!empty($project['image'])): ?>
   <a href="<?php echo $project_link; ?>" class="my-card-media my-card-media--tall">
-    <img src="<?php echo getBaseUrl() . htmlspecialchars($project['image']); ?>"
+    <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($project['image']) : $project['image']); ?>"
          alt="<?php echo htmlspecialchars($project['title']); ?>"
          loading="lazy" decoding="async">
   </a>

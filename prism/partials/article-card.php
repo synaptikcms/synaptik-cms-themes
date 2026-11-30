@@ -9,7 +9,7 @@ $article_link = $article_link ?? '#';
 <article class="article-card">
   <a href="<?php echo $article_link; ?>" class="article-card-media" tabindex="-1" aria-hidden="true">
     <?php if (!empty($article['image'])): ?>
-    <img src="<?php echo getBaseUrl() . htmlspecialchars($article['image']); ?>"
+    <img src="<?php echo getBaseUrl() . htmlspecialchars(function_exists('get_thumb_src') ? get_thumb_src($article['image']) : $article['image']); ?>"
          alt="<?php echo htmlspecialchars($article['title']); ?>"
          loading="lazy">
     <?php else: ?>

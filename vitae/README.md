@@ -14,6 +14,21 @@ Or manually: copy the `vitae/` folder into `theme/` and activate from the theme 
 
 ---
 
+## Demo content (fastest way to start)
+
+Requires Synaptik CMS 1.4.9 or later. After activating the theme, open **Admin → Appearance → Themes** and click **Install demo content** on the theme card. A window lets you choose what to apply:
+
+- **Demo menu and display settings**: replaces the main menu and sets the per-page counts and labels the demo uses.
+- **Demo site title, tagline, footer and contact email**: replaces your site identity with fictional details.
+
+It creates the `home-data` page with roles, bio, stats, skills and timeline filled in, the Experience, Skills, About and Contact pages using the CV templates, three projects, three articles, their images, categories, tags and the menu. It also adds the five custom fields the home page reads (roles, bio, stats, skills, timeline).
+
+What it never does: overwrite an existing page, article or project (an item with the same URL is skipped), or touch your own content. Everything it creates is fictional (names, address, phone, email), so replace it with your own.
+
+To undo, click **Remove demo content** on the same card. It deletes only the items and images it created, and restores the menu and settings it changed (unless you modified them since). Your own content stays.
+
+---
+
 ## Quick overview — how it all fits together
 
 Vitae has **two kinds of content**:

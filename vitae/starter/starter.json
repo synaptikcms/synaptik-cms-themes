@@ -1,0 +1,110 @@
+{
+  "name": "Vitae demo",
+  "settings": {
+    "show_articles_on_homepage": true,
+    "show_projects_on_homepage": true,
+    "show_breadcrumbs": false,
+    "show_search_icon": true
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "url": ""
+    },
+    {
+      "label": "Experience",
+      "url": "experience/"
+    },
+    {
+      "label": "Skills",
+      "url": "skills/"
+    },
+    {
+      "label": "Projects",
+      "url": "projects/"
+    },
+    {
+      "label": "Blog",
+      "url": "articles/"
+    },
+    {
+      "label": "Contact",
+      "url": "contact/"
+    }
+  ],
+  "identity": {
+    "site_title": "Taylor Reed",
+    "site_description": "Product designer and front-end developer building calm, fast digital products for small teams.",
+    "footer_text": "&copy; {year} Taylor Reed. All rights reserved.",
+    "footer_social_links": [
+      {
+        "platform": "github",
+        "url": "https://example.com/github"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://example.com/linkedin"
+      }
+    ],
+    "contact_email": "hello@example.com"
+  },
+  "custom_fields": {
+    "page": [
+      {
+        "key": "roles",
+        "label": "Roles",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "bio",
+        "label": "Bio",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "stats",
+        "label": "Stats",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "skills",
+        "label": "Skills",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "timeline",
+        "label": "Timeline",
+        "type": "textarea",
+        "required": false
+      }
+    ]
+  },
+  "categories": {
+    "case-studies": {
+      "name": "Case studies"
+    },
+    "notes": {
+      "name": "Notes"
+    }
+  },
+  "tags": {
+    "design": {
+      "name": "Design"
+    },
+    "frontend": {
+      "name": "Front-end"
+    },
+    "accessibility": {
+      "name": "Accessibility"
+    },
+    "systems": {
+      "name": "Systems"
+    },
+    "performance": {
+      "name": "Performance"
+    }
+  }
+}

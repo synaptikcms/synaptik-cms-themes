@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "page_banner",
+      "v": {
+        "eyebrow": "Contact",
+        "title": "We would be glad to hear from you",
+        "lead": "Tell us a little about your organisation and what you would like to achieve."
+      }
+    },
+    {
+      "type": "contact_panel",
+      "v": {
+        "title": "Our details",
+        "address": "12 Example Street, Sampletown",
+        "email": "contact@example.com",
+        "phone": "+00 000 000 000",
+        "form": "1"
+      }
+    }
+  ]
+}

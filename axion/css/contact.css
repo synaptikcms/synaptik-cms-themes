@@ -5,4 +5,4 @@
 .sl-contact-form input:focus, .sl-contact-form textarea:focus, .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--ax-ink); }
 .sl-contact-form textarea, .contact-form textarea { min-height: 160px; resize: vertical; }
 .sl-contact-form button, .sl-contact-form input[type="submit"], .contact-form button, .contact-form input[type="submit"] { justify-self: start; display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; font-size: 0.95rem; font-weight: 600; background: var(--ax-ink); color: var(--ax-bg); border: 1px solid var(--ax-ink); border-radius: var(--ax-r-pill); transition: background var(--ax-dur) var(--ax-ease), transform var(--ax-dur) var(--ax-ease); }
-.sl-contact-form button:hover, .contact-form button:hover { background: #000; transform: translateY(-1px); }
+.sl-contact-form button:hover, .contact-form button:hover { background: var(--ax-btn-hover); transform: translateY(-1px); }
