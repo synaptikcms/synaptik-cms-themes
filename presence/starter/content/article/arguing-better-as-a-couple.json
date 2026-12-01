@@ -1,0 +1,38 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "practice-notes",
+  "tags": [
+    "couples",
+    "relationships"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/practice-2.webp",
+  "image_alt": "Navy circle on pale blue",
+  "custom_fields": {
+    "reading_time": "5 min"
+  },
+  "title": "Arguing better as a couple",
+  "date": "2026-09-14",
+  "content": "<p>Every couple argues. What distinguishes couples who last is not the absence of conflict but the way they repair afterwards.</p><h2>The pattern behind the fight</h2><p>Most arguments are about the same two or three things wearing different clothes. Naming the pattern takes the heat out of the content.</p><blockquote><p>It is not who is right. It is whether you can still reach each other.</p></blockquote><h2>Repair is a skill</h2><p>A good repair is short, specific and unforced: \"I got loud, I am sorry, can we try again?\"</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "arguing-better-as-a-couple",
+  "custom_slug": "arguing-better-as-a-couple",
+  "summary": "Couples who last are not those who never fight, but those who repair well."
+}

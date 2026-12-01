@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "theme": "Presence",
+    "locale": "en"
+  },
+  "presence_contact": "Get in touch",
+  "presence_learn_more": "Learn more",
+  "presence_approach_label": "Approach",
+  "presence_approach_title": "How I work",
+  "presence_testimonials_label": "Testimonials",
+  "presence_testimonials_title": "What people say",
+  "presence_no_content": "No content published yet.",
+  "presence_contact_eyebrow": "Contact",
+  "presence_contact_details": "Contact details",
+  "presence_contact_form_title": "Send a message"
+}

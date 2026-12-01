@@ -1,0 +1,39 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "groups",
+  "tags": [
+    "mindfulness"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/group-1.webp",
+  "image_alt": "Two overlapping circles",
+  "custom_fields": {
+    "format": "Weekly group",
+    "duration": "90 min",
+    "place": "Sampletown"
+  },
+  "title": "Mindful Mondays",
+  "date": "2026-09-01",
+  "content": "<p>A weekly evening group to slow down, breathe and share without having to perform.</p><h2>What we do</h2><p>Each session combines a short guided practice, a theme and open sharing. You can come once or all term.</p><ul><li>Small group, maximum eight people</li><li>Facilitated by Jordan Avery</li><li>Confidential, no experience needed</li></ul><p>[button url=\"contact/\" label=\"Ask about this group\" style=\"primary\"]</p>",
+  "slug": "mindful-mondays",
+  "custom_slug": "mindful-mondays",
+  "description": "A weekly evening group to slow down, breathe and share, without having to perform."
+}

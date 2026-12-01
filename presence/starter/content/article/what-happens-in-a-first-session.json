@@ -1,0 +1,37 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "practice-notes",
+  "tags": [
+    "anxiety"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/practice-1.webp",
+  "image_alt": "Sage circle",
+  "custom_fields": {
+    "reading_time": "4 min"
+  },
+  "title": "What actually happens in a first session",
+  "date": "2026-09-30",
+  "content": "<p>The first session is often the hardest to imagine. Here is what to expect, step by step.</p><h2>The first ten minutes</h2><p>We start with the practicalities: confidentiality, how we will work, what you would like to leave with. Then I invite you to start wherever you wish.</p><blockquote><p>You do not have to know what to say. Showing up is enough.</p></blockquote><h2>The last ten minutes</h2><p>We close by naming what stood out. You decide whether you want to come back; there is no pressure either way.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "what-happens-in-a-first-session",
+  "custom_slug": "what-happens-in-a-first-session",
+  "summary": "A step-by-step look at the first appointment, so there are no surprises."
+}

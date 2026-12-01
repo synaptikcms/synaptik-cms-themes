@@ -1,0 +1,37 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "reflections",
+  "tags": [
+    "grief"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/reflect-3.webp",
+  "image_alt": "Blue circle and peach circle",
+  "custom_fields": {
+    "reading_time": "6 min"
+  },
+  "title": "Grief is not a problem to solve",
+  "date": "2026-10-12",
+  "content": "<p>We treat sadness as a malfunction. Yet grief is one of the most sane responses to loss we have.</p><h2>What helps and what does not</h2><p>Advice, timelines and silver linings rarely help. Company does. Being allowed to say the same sentence for the fifth time helps.</p><blockquote><p>Grief is love with nowhere to go.</p></blockquote><h2>Making room</h2><p>Make a small ritual: a candle, a walk, a letter you never send. The point is not to feel better but to feel accompanied.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "grief-is-not-a-problem-to-solve",
+  "custom_slug": "grief-is-not-a-problem-to-solve",
+  "summary": "Grief is not a malfunction. It is love with nowhere to go, and it asks for company, not solutions."
+}

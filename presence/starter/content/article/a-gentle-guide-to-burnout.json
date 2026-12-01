@@ -1,0 +1,37 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "practice-notes",
+  "tags": [
+    "burnout"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/reflect-2.webp",
+  "image_alt": "Terracotta circle",
+  "custom_fields": {
+    "reading_time": "6 min"
+  },
+  "title": "A gentle guide to recognising burnout early",
+  "date": "2026-08-12",
+  "content": "<p>Burnout rarely arrives overnight. It builds, quietly, out of ordinary weeks that never quite let you recover.</p><h2>The early signs</h2><p>Irritability, a flat sense of humour and the feeling that small tasks have become mountains are often the first signals.</p><blockquote><p>You are not failing. You are depleted, and those are different things.</p></blockquote><h2>What to do first</h2><p>Reduce one thing. Protect one hour. Tell one person. The goal is to interrupt the spiral, not to solve everything at once.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "a-gentle-guide-to-burnout",
+  "custom_slug": "a-gentle-guide-to-burnout",
+  "summary": "Burnout builds quietly. Here are the early signs and the first small steps worth taking."
+}

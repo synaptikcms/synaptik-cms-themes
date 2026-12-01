@@ -1,0 +1,38 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "reflections",
+  "tags": [
+    "boundaries",
+    "relationships"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/reflect-2.webp",
+  "image_alt": "Terracotta circle on cream",
+  "custom_fields": {
+    "reading_time": "4 min"
+  },
+  "title": "Saying no without the guilt",
+  "date": "2026-10-27",
+  "content": "<p>Boundaries are often described as walls. In practice, they are closer to a gate: you decide who comes in, when, and for how long.</p><h2>Where the guilt comes from</h2><p>Guilt after a no is not proof that you did something wrong. It is often the sound of an old rule being broken: \"good people always say yes\".</p><blockquote><p>No is a complete sentence, but it does not have to be a cold one.</p></blockquote><h2>A three-step way to answer</h2><p>Pause before replying. Say what is true in one sentence. Offer an alternative only if you really mean it.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "saying-no-without-guilt",
+  "custom_slug": "saying-no-without-guilt",
+  "summary": "A boundary is less a wall than a gate. Here is a simple way to answer without over-explaining."
+}

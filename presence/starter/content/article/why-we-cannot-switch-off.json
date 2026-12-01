@@ -1,0 +1,38 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "reflections",
+  "tags": [
+    "burnout",
+    "mindfulness"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/reflect-1.webp",
+  "image_alt": "Soft overlapping circles",
+  "custom_fields": {
+    "reading_time": "5 min"
+  },
+  "title": "Why we cannot switch off, and what to do about it",
+  "date": "2026-11-08",
+  "content": "<p>We have never been so connected and so tired. Rest has become something we schedule rather than something we feel.</p><h2>The quiet cost of being always available</h2><p>Most of the people I meet are not lacking willpower. They are running a strategy that once worked: be useful, be reachable, never let anyone down. The strategy has simply outlived its purpose.</p><blockquote><p>Rest is not the reward for finishing. It is the ground you finish from.</p></blockquote><h2>Small experiments, not big resolutions</h2><p>Instead of promising to change everything, try a ten-minute experiment: one phone-free walk, one unanswered message for an hour. Observe, do not grade yourself.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "why-we-cannot-switch-off",
+  "custom_slug": "why-we-cannot-switch-off",
+  "summary": "Always-on tiredness is rarely a willpower problem. It is an old strategy that has outlived its purpose."
+}

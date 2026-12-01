@@ -1,0 +1,262 @@
+{
+  "name": "Presence demo",
+  "settings": {
+    "articles_per_page": 6,
+    "projects_per_page": 3,
+    "show_articles_on_homepage": true,
+    "show_projects_on_homepage": true,
+    "show_breadcrumbs": false,
+    "show_search_icon": false,
+    "type_labels": {
+      "article": {
+        "singular": "Reflection",
+        "plural": "Reflections"
+      },
+      "page": {
+        "singular": "",
+        "plural": ""
+      },
+      "project": {
+        "singular": "Group",
+        "plural": "Groups"
+      }
+    },
+    "date_format": "d-m-Y",
+    "default_menu_style": "grouped",
+    "default_menu_order": "date_desc"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "url": ""
+    },
+    {
+      "label": "Approach",
+      "url": "approach/"
+    },
+    {
+      "label": "Sessions",
+      "url": "sessions/"
+    },
+    {
+      "label": "Reflections",
+      "url": "reflections/"
+    },
+    {
+      "label": "Groups",
+      "url": "groups/"
+    },
+    {
+      "label": "Questions",
+      "url": "faq/"
+    }
+  ],
+  "identity": {
+    "site_title": "Jordan Avery",
+    "site_description": "Gestalt psychotherapy and coaching for adults and couples, in Sampletown and online.",
+    "footer_text": "&copy; {year} Jordan Avery &middot; Gestalt psychotherapist",
+    "footer_social_links": [
+      {
+        "platform": "instagram",
+        "url": "https://example.com/instagram"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://example.com/linkedin"
+      }
+    ],
+    "contact_email": "hello@example.com"
+  },
+  "custom_fields": {
+    "article": [
+      {
+        "key": "reading_time",
+        "label": "Reading time",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "page": [
+      {
+        "key": "tagline",
+        "label": "Tagline",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "intro",
+        "label": "Intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "stats",
+        "label": "Stats",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "phone",
+        "label": "Phone",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "address",
+        "label": "Address",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "approach_items",
+        "label": "Approach items",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "testimonials",
+        "label": "Testimonials",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "cta_title",
+        "label": "[CTA] Title",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "cta_text",
+        "label": "[CTA] Text",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "cta_button",
+        "label": "[CTA] Button label",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "approach_eyebrow",
+        "label": "[Approach] Eyebrow",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "approach_title",
+        "label": "[Approach] Title",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "approach_intro",
+        "label": "[Approach] Intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "sessions_steps_eyebrow",
+        "label": "[Sessions] Eyebrow steps",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "sessions_steps_title",
+        "label": "[Sessions] Title steps",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "sessions_steps",
+        "label": "[Sessions] Steps",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "sessions_pricing_eyebrow",
+        "label": "[Sessions] Eyebrow pricing",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "sessions_pricing_title",
+        "label": "[Sessions] Title pricing",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "sessions_pricing_intro",
+        "label": "[Sessions] Intro pricing",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "sessions_pricing",
+        "label": "[Sessions] Pricing",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "sessions_footnote",
+        "label": "[Sessions] Footnote",
+        "type": "textarea",
+        "required": false
+      }
+    ],
+    "project": [
+      {
+        "key": "format",
+        "label": "Format",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "duration",
+        "label": "Duration",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "place",
+        "label": "Place",
+        "type": "text",
+        "required": false
+      }
+    ]
+  },
+  "categories": {
+    "reflections": {
+      "name": "Reflections"
+    },
+    "practice-notes": {
+      "name": "Practice notes"
+    },
+    "groups": {
+      "name": "Groups"
+    }
+  },
+  "tags": {
+    "anxiety": {
+      "name": "Anxiety"
+    },
+    "relationships": {
+      "name": "Relationships"
+    },
+    "burnout": {
+      "name": "Burnout"
+    },
+    "boundaries": {
+      "name": "Boundaries"
+    },
+    "grief": {
+      "name": "Grief"
+    },
+    "couples": {
+      "name": "Couples"
+    },
+    "mindfulness": {
+      "name": "Mindfulness"
+    }
+  }
+}

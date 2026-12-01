@@ -1,0 +1,38 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "reflections",
+  "tags": [
+    "mindfulness",
+    "anxiety"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/practice-1.webp",
+  "image_alt": "Sage circle",
+  "custom_fields": {
+    "reading_time": "3 min"
+  },
+  "title": "Listening to your body in meetings",
+  "date": "2026-07-21",
+  "content": "<p>The body reacts to a difficult conversation long before the mind catches up. That is useful information.</p><h2>Reading the signals</h2><p>A held breath, a tight jaw or a sudden need to leave the room all tell you something about what matters to you.</p><blockquote><p>The body is always in the present, even when we are not.</p></blockquote><h2>A thirty-second reset</h2><p>Plant your feet, let your shoulders drop, breathe out slowly. Then decide what you want to say.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "listening-to-the-body-in-meetings",
+  "custom_slug": "listening-to-the-body-in-meetings",
+  "summary": "Your body reacts first. Learn to use that as information rather than as an interruption."
+}

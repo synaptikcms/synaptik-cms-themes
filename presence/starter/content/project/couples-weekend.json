@@ -1,0 +1,40 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "groups",
+  "tags": [
+    "couples",
+    "relationships"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/group-3.webp",
+  "image_alt": "Peach and terracotta circles",
+  "custom_fields": {
+    "format": "Residential weekend",
+    "duration": "2 days",
+    "place": "Countryside retreat"
+  },
+  "title": "Couples weekend",
+  "date": "2026-04-10",
+  "content": "<p>A weekend away from routine to practise talking and listening, together and apart.</p><h2>The weekend</h2><p>Guided exercises, free time and space to talk. No exposure, no obligation to share more than you want.</p><ul><li>Small group, maximum eight people</li><li>Facilitated by Jordan Avery</li><li>Confidential, no experience needed</li></ul><p>[button url=\"contact/\" label=\"Ask about this group\" style=\"primary\"]</p>",
+  "slug": "couples-weekend",
+  "custom_slug": "couples-weekend",
+  "description": "A weekend away from routine to practise talking and listening, together and apart."
+}

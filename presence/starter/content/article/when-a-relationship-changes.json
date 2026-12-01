@@ -1,0 +1,38 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "reflections",
+  "tags": [
+    "relationships",
+    "grief"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/reflect-3.webp",
+  "image_alt": "Blue and peach circles",
+  "custom_fields": {
+    "reading_time": "5 min"
+  },
+  "title": "When a relationship changes and you are not ready",
+  "date": "2026-06-30",
+  "content": "<p>Friendships drift, partners change, parents age. Not every change is a loss, but most of them ask something of us.</p><h2>Staying with the in-between</h2><p>There is a stage between the old way and the new one that feels like nothing. It is not nothing; it is where the shift happens.</p><blockquote><p>Transitions do not ask us to be ready. They ask us to be present.</p></blockquote><h2>Small rituals of transition</h2><p>Name what is ending. Name what you hope for. Do something small to mark the passage.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "when-a-relationship-changes",
+  "custom_slug": "when-a-relationship-changes",
+  "summary": "Between the old way and the new one there is a stage that feels like nothing. It is where the shift happens."
+}

@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "theme": "Presence",
+    "locale": "fr"
+  },
+  "presence_contact": "Me contacter",
+  "presence_learn_more": "En savoir plus",
+  "presence_approach_label": "Approche",
+  "presence_approach_title": "Ma façon de travailler",
+  "presence_testimonials_label": "Témoignages",
+  "presence_testimonials_title": "Ce qu'ils en disent",
+  "presence_no_content": "Aucun contenu publié pour le moment.",
+  "presence_contact_eyebrow": "Contact",
+  "presence_contact_details": "Coordonnées",
+  "presence_contact_form_title": "Envoyer un message"
+}

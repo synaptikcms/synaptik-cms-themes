@@ -1,0 +1,38 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "practice-notes",
+  "tags": [
+    "anxiety",
+    "mindfulness"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/practice-3.webp",
+  "image_alt": "Terracotta and slate circles",
+  "custom_fields": {
+    "reading_time": "5 min"
+  },
+  "title": "Anxiety lives in the body first",
+  "date": "2026-08-29",
+  "content": "<p>Before the worrying thought comes the tight chest, the shallow breath, the clenched jaw.</p><h2>Start where it starts</h2><p>Working with the body is not a detour from therapy. It is often the shortest route to what matters.</p><blockquote><p>The body keeps the score, but it can also keep the peace.</p></blockquote><h2>Three grounding practices</h2><p>Feet on the floor, a slow exhale longer than the inhale, and naming five things you can see. Simple, and surprisingly effective.</p><ul><li>Notice what your body does first.</li><li>Name it without judging it.</li><li>Ask what it is trying to protect.</li></ul>",
+  "slug": "anxiety-and-the-body",
+  "custom_slug": "anxiety-and-the-body",
+  "summary": "Anxiety usually reaches the body before it reaches the mind. Three simple grounding practices."
+}

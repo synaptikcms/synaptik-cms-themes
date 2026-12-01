@@ -1,0 +1,14 @@
+.contact-form { display: grid; gap: var(--space-md); margin: 0; }
+.contact-field { display: flex; flex-direction: column; gap: 6px; }
+.contact-field label { font-size: 0.82rem; font-weight: 600; color: var(--text-main); }
+.contact-field .required-mark { color: var(--color-secondary); }
+.contact-field input[type="text"], .contact-field input[type="email"], .contact-field textarea { width: 100%; padding: 12px 16px; font: inherit; font-size: 0.97rem; color: var(--text-main); background: var(--bg-darker); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-sm); transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast); }
+.contact-field input::placeholder, .contact-field textarea::placeholder { color: var(--text-secondary); opacity: 0.7; }
+.contact-field input:focus, .contact-field textarea:focus { outline: none; background: var(--c-bg); border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(59, 79, 107, 0.12); }
+.contact-field textarea { min-height: 160px; resize: vertical; }
+.contact-submit { margin-top: var(--space-xs); justify-self: start; }
+.contact-submit button { align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 12px 30px; font: inherit; font-size: 0.95rem; font-weight: 600; color: #ffffff; background: var(--color-primary); border: 1.5px solid transparent; border-radius: 999px; cursor: pointer; transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast); }
+.contact-submit button:hover { background: #2e3d54; transform: translateY(-2px); box-shadow: 0 12px 24px rgba(59, 79, 107, 0.25); }
+.contact-status { margin: 0 0 var(--space-md); padding: var(--space-md); border-radius: var(--border-radius-sm); font-size: 0.95rem; }
+.contact-status.success { background: #eaf4ee; color: #285c40; border: 1px solid #c4e0d0; }
+.contact-status.error { background: #f8eceb; color: #7d2f2d; border: 1px solid #e8c7c5; }

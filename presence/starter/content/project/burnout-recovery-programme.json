@@ -1,0 +1,39 @@
+{
+  "meta_title": "",
+  "meta_description": "",
+  "meta_keywords": "",
+  "canonical_url": "",
+  "schema_type": "WebPage",
+  "og_title": "",
+  "og_description": "",
+  "og_image": "",
+  "show_featured_image": true,
+  "show_date": true,
+  "show_title": true,
+  "show_related_items": true,
+  "gallery_layout": "grid",
+  "category": "groups",
+  "tags": [
+    "burnout"
+  ],
+  "show_tags_at_bottom": true,
+  "content_format": "html",
+  "show_in_menu": false,
+  "menu_order": 0,
+  "related_items": [],
+  "status": "published",
+  "publish_at": "",
+  "image": "@starter/group-2.webp",
+  "image_alt": "Sage circle",
+  "custom_fields": {
+    "format": "12-week programme",
+    "duration": "2 h weekly",
+    "place": "Sampletown + video"
+  },
+  "title": "Burnout recovery programme",
+  "date": "2026-06-15",
+  "content": "<p>Twelve weeks to understand how you got here and rebuild a sustainable rhythm.</p><h2>How it works</h2><p>The programme alternates group sessions, individual check-ins and practical tools you can use between meetings.</p><ul><li>Small group, maximum eight people</li><li>Facilitated by Jordan Avery</li><li>Confidential, no experience needed</li></ul><p>[button url=\"contact/\" label=\"Ask about this group\" style=\"primary\"]</p>",
+  "slug": "burnout-recovery-programme",
+  "custom_slug": "burnout-recovery-programme",
+  "description": "Twelve weeks to understand how you got here and to rebuild a rhythm that lasts."
+}
